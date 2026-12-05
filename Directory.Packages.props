@@ -15,8 +15,8 @@
     <PackageVersion Include="CommunityToolkit.WinUI.Animations" Version="8.3.260402-preview2" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
     <!-- Tests -->
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
   </ItemGroup>
 </Project>
